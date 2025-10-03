@@ -1,0 +1,1 @@
+wap to print a program that goes like 1 121  12321 and so on 

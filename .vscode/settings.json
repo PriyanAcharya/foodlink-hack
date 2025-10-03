@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "stdio.h": "c",
+        "REPORT.C": "cpp",
+        "iostream": "cpp"
+    }
+}
